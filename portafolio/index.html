@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EX.PLORA: explorando la creatividad, la tecnología, la mente y arte culinario a través del diseño digital.">
+    <title>EX.PLORA | Portafolio Digital</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =================================
+         PANTALLA DE BIENVENIDA
+    ================================== -->
+
+    <section class="intro-screen" id="introScreen">
+
+        <div class="intro-logo">EX<span>.</span>PLORA</div>
+
+        <div class="intro-subtitle">
+            DOS DISCIPLINAS, UNA EXPERIENCIA
+        </div>
+
+        <div class="intro-stage">
+
+            <!-- PERSONAJE DE GASTRONOMÍA -->
+            <div class="intro-character chef-character">
+                <img src="imagenes/chef.png"
+                     alt="Personaje de Gastronomía">
+                <span>GASTRONOMÍA</span>
+            </div>
+
+            <!-- PERSONAJE DE PSICOLOGÍA -->
+            <div class="intro-character psychology-character">
+                <img src="imagenes/psicologa.png"
+                     alt="Personaje de Psicología">
+                <span>PSICOLOGÍA</span>
+            </div>
+
+        </div>
+
+        <div class="intro-message">
+            <h1>¿ESTÁS LISTO PARA EMPEZAR?</h1>
+
+            <p>
+                Descubre, aprende y explora nuevas ideas
+                a través de la creatividad digital.
+            </p>
+
+            <button id="startExploration">
+                COMENZAR EXPLORACIÓN →
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         CONTENIDO PRINCIPAL
+    ================================== -->
+
+    <div id="mainPortfolio">
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+
+        <header class="header">
+
+            <a href="#inicio" class="logo">
+                EX<span>.</span>PLORA
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Abrir menú">
+                ☰
+            </button>
+
+            <nav id="nav">
+                <a href="#inicio">Inicio</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#carreras">Carreras</a>
+                <a href="#herramientas">Herramientas</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#juegos">Juegos</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+        </header>
+
+
+        <!-- INICIO -->
+
+        <main>
+
+            <section class="hero section" id="inicio">
+
+                <div class="hero-content">
+
+                    <span class="hero-label">
+                        PORTAFOLIO DIGITAL · RA5
+                    </span>
+
+                    <h1>
+                        explorando la creatividad, la tecnología, la mente 
+                        y arte culinario a través del diseño digital.
+                    </h1>
+
+                    <p>
+                        Curso: Herramientas Digitales.
+                        Docente: Dra. Sandoval Rodríguez Keory.
+                        Ciclo: II.
+                    </p>
+
+                    <a href="#nosotros" class="hero-button">
+                        DESCUBRIR MÁS →
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- NOSOTROS -->
+
+            <section class="section" id="nosotros">
+
+                <div class="section-heading">
+                    <span>CONÓCENOS</span>
+                    <h2>¿Quiénes somos?</h2>
+                    <p>
+                        Dos estudiantes, diferentes perspectivas
+                        y un mismo objetivo: aprender e innovar.
+                    </p>
+                </div>
+
+                <div class="profile-grid">
+
+                    <article class="profile-card">
+
+                        <div class="profile-photo">
+                            <img src="img/gastronomia.jpg"
+                                 alt="Estudiante de Gastronomía">
+                        </div>
+
+                        <div class="profile-info">
+                            <h3>EDWARD CASTRO VEGA</h3>
+                            <p>Estudiante de Gastronomía</p>
+                            <button onclick="openProfile('gastronomia')">
+                                Conocer perfil
+                            </button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="profile-card">
+
+                        <div class="profile-photo">
+                            <img src="img/psicologia.jpg"
+                                 alt="Estudiante de Psicología">
+                        </div>
+
+                        <div class="profile-info">
+                            <h3>MILAGROS VILLARREAL ESPINOZA</h3>
+                            <p>Estudiante de Psicología</p>
+                            <button onclick="openProfile('psicologia')">
+                                Conocer perfil
+                            </button>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- INFORMACIÓN DE LAS CARRERAS -->
+
+            <section class="section" id="carreras">
+
+                <div class="section-heading">
+                    <span>NUESTRAS DISCIPLINAS</span>
+                    <h2>Dos perspectivas, un mismo espacio</h2>
+                </div>
+
+                <div class="career-grid">
+
+                    <article class="career-card">
+                        <div class="career-icon">🍳</div>
+                        <h3>Gastronomía</h3>
+                        <p>
+                             <h3>La creatividad culinaria en la era digital</h3>
+
+                            La tecnología permite innovar en el ámbito gastronómico 
+                            mediante herramientas digitales que facilitan la búsqueda 
+                            de recetas, el diseño de menús, la promoción de emprendimientos 
+                            y la presentación de propuestas culinarias.
+                        </p>
+                    </article>
+
+                    <article class="career-card">
+                        <div class="career-icon">🧠</div>
+                        <h3>Psicología</h3>
+                        <p>
+                            <h3>La mente y el aprendizaje conectados con la tecnología</h3>
+
+                            Las herramientas digitales permiten crear recursos educativos, 
+                            organizar información, desarrollar materiales interactivos y 
+                            facilitar la comunicación y el aprendizaje.
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- HERRAMIENTAS DIGITALES -->
+
+            <section class="section" id="herramientas">
+
+                <div class="section-heading">
+                    <span>TECNOLOGÍA E INNOVACIÓN</span>
+                    <h2>Herramientas digitales</h2>
+                    <p>
+                        Recursos tecnológicos que facilitan
+                        el aprendizaje y la creación de contenido.
+                    </p>
+                </div>
+
+                <div class="tools-grid">
+
+    <!-- CANVA -->
+    <article class="tool-card" tabindex="0">
+        <div class="tool-card-inner">
+
+            <div class="tool-front">
+                <img src="img/canva.png"
+                     alt="Logo de Canva">
+
+                <h3>Canva</h3>
+                <span>Gira para descubrir ↻</span>
+            </div>
+
+            <div class="tool-back">
+                <h3>Canva</h3>
+                <p><strong>¿Para qué sirve?</strong></p>
+                <p>Permite diseñar presentaciones, infografías, afiches, invitaciones y contenido visual.</p>
+                <p><strong>Aplicación:</strong> comunicar ideas de manera creativa y visual.</p>
+            </div>
+
+        </div>
+    </article>
+
+
+    <!-- CHATGPT -->
+    <article class="tool-card" tabindex="0">
+        <div class="tool-card-inner">
+
+            <div class="tool-front">
+                <img src="img/chatgpt.png"
+                     alt="Logo de ChatGPT">
+
+                <h3>ChatGPT</h3>
+                <span>Gira para descubrir ↻</span>
+            </div>
+
+            <div class="tool-back">
+                <h3>ChatGPT</h3>
+                <p><strong>¿Para qué sirve?</strong></p>
+                <p>Es una herramienta de inteligencia artificial que permite generar ideas, resolver dudas y organizar información.</p>
+                <p><strong>Aplicación:</strong> apoyar la investigación y el aprendizaje.</p>
+            </div>
+
+        </div>
+    </article>
+
+
+    <!-- POWERPOINT -->
+    <article class="tool-card" tabindex="0">
+        <div class="tool-card-inner">
+
+            <div class="tool-front">
+                <img src="img/powerpoint.png"
+                     alt="Logo de PowerPoint">
+
+                <h3>PowerPoint</h3>
+                <span>Gira para descubrir ↻</span>
+            </div>
+
+            <div class="tool-back">
+                <h3>PowerPoint</h3>
+                <p><strong>¿Para qué sirve?</strong></p>
+                <p>Permite crear presentaciones con textos, imágenes, gráficos, videos y animaciones.</p>
+                <p><strong>Aplicación:</strong> exponer proyectos y comunicar conocimientos.</p>
+            </div>
+
+        </div>
+    </article>
+
+
+    <!-- GENIALLY -->
+    <article class="tool-card" tabindex="0">
+        <div class="tool-card-inner">
+
+            <div class="tool-front">
+                <img src="img/genially.png"
+                     alt="Logo de Genially">
+
+                <h3>Genially</h3>
+                <span>Gira para descubrir ↻</span>
+            </div>
+
+            <div class="tool-back">
+                <h3>Genially</h3>
+                <p><strong>¿Para qué sirve?</strong></p>
+                <p>Permite crear presentaciones interactivas, juegos, infografías y contenidos animados.</p>
+                <p><strong>Aplicación:</strong> desarrollar experiencias dinámicas de aprendizaje.</p>
+            </div>
+
+        </div>
+    </article>
+
+
+    <!-- GOOGLE FORMS -->
+    <article class="tool-card" tabindex="0">
+        <div class="tool-card-inner">
+
+            <div class="tool-front">
+                <img src="img/googleforms.png"
+                     alt="Logo de Google Forms">
+
+                <h3>Google Forms</h3>
+                <span>Gira para descubrir ↻</span>
+            </div>
+
+            <div class="tool-back">
+                <h3>Google Forms</h3>
+                <p><strong>¿Para qué sirve?</strong></p>
+                <p>Permite elaborar formularios, encuestas y cuestionarios para recopilar información.</p>
+                <p><strong>Aplicación:</strong> obtener respuestas y organizar datos.</p>
+            </div>
+
+        </div>
+    </article>
+
+
+    <!-- CAPCUT -->
+    <article class="tool-card" tabindex="0">
+        <div class="tool-card-inner">
+
+            <div class="tool-front">
+                <img src="img/capcut.png""
+                     alt="Logo de CapCut">
+
+                <h3>CapCut</h3>
+                <span>Gira para descubrir ↻</span>
+            </div>
+
+            <div class="tool-back">
+                <h3>CapCut</h3>
+                <p><strong>¿Para qué sirve?</strong></p>
+                <p>Permite editar videos, añadir música, textos, efectos y transiciones.</p>
+                <p><strong>Aplicación:</strong> producir contenido audiovisual creativo.</p>
+            </div>
+
+        </div>
+    </article>
+
+</div>
+
+            </section>
+
+
+            <!-- PROYECTOS -->
+
+            <section class="section" id="proyectos">
+
+                <div class="section-heading">
+                    <span>NUESTRO TRABAJO</span>
+                    <h2>Proyectos y experiencias</h2>
+                    <p>
+                        Una recopilación de actividades,
+                        trabajos y aprendizajes desarrollados.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+
+    <div class="project-card">
+        <div class="project-image">
+            <img src="anexos/anexo1.jpg" alt="Trabajo Grupal">
+        </div>
+        <h3>Proyecto en grupo</h3>
+        <p>Registro de las actividades y trabajos realizados.</p>
+    </div>
+
+    <div class="project-card">
+        <div class="project-image">
+            <img src="anexos/anexo2.jpg" alt="Trabajo de Psicología">
+        </div>
+        <h3>Proyecto Grupal</h3>
+        <p>Registro de las actividades y trabajos realizados.</p>
+    </div>
+
+    <div class="project-card">
+        <div class="project-image">
+            <img src="anexos/anexo3.jpg" alt="Proyecto digital">
+        </div>
+        <h3>Proyecto digital</h3>
+        <p>Registro de las actividades y trabajos realizados.</p>
+    </div>
+
+</div>
+
+            </section>
+
+
+            <!-- ==========================================
+     ZONA DE JUEGOS EX.PLORA
+========================================== -->
+
+<section class="section games-section" id="juegos">
+
+    <!-- PORTADA DE JUEGOS -->
+            
+    <!-- TÍTULO -->
+
+    <div class="section-heading games-heading">
+
+        <span>ELIGE TU DESAFÍO</span>
+
+        <h2>Zona interactiva</h2>
+
+        <p>
+            Cada reto es una oportunidad para aprender.
+            ¡Consigue XP y desbloquea nuevos logros!
+        </p>
+
+    </div>
+
+
+    <!-- PANEL DE PROGRESO -->
+
+    <div class="game-dashboard">
+
+        <div class="score-box">
+            <div class="dashboard-icon">⭐</div>
+            <span>EXPERIENCIA</span>
+            <strong id="xpValue">0 XP</strong>
+        </div>
+
+        <div class="score-box">
+            <div class="dashboard-icon">🏅</div>
+            <span>RANGO ACTUAL</span>
+            <strong id="levelName">Explorador digital</strong>
+        </div>
+
+        <div class="progress-container">
+
+            <div class="progress-title">
+                <span>Tu progreso</span>
+                <span>🚀</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="xpProgress"></div>
+            </div>
+
+            <p id="nextLevel">Siguiente nivel</p>
+
+        </div>
+
+        <div id="badges"></div>
+
+    </div>
+
+
+    <!-- TARJETAS DE JUEGOS -->
+
+    <div class="games-grid" id="gamesContainer">
+
+
+        <!-- DESAFÍO DIGITAL -->
+
+        <article class="game-card game-purple">
+
+            <div class="game-card-top">
+                <span class="game-category">TECNOLOGÍA</span>
+                <span class="game-number">01</span>
+            </div>
+
+            <div class="game-icon">🧩</div>
+
+            <h3>Desafío digital</h3>
+
+            <p>
+                Resuelve retos y descubre cuánto sabes
+                sobre las herramientas digitales.
+            </p>
+
+            <div class="game-card-bottom">
+                <span>⚡ Nivel fácil</span>
+
+                <button onclick="startGame('desafio')">
+                    JUGAR AHORA →
+                </button>
+            </div>
+
+        </article>
+
+
+        <!-- QUIZ TECNOLÓGICO -->
+
+        <article class="game-card game-blue">
+
+            <div class="game-card-top">
+                <span class="game-category">CONOCIMIENTO</span>
+                <span class="game-number">02</span>
+            </div>
+
+            <div class="game-icon">🧠</div>
+
+            <h3>Quiz tecnológico</h3>
+
+            <p>
+                Pon a prueba tus conocimientos
+                sobre tecnología y aprendizaje.
+            </p>
+
+            <div class="game-card-bottom">
+                <span>🎯 Nivel medio</span>
+
+                <button onclick="startGame('quiz')">
+                    JUGAR AHORA →
+                </button>
+            </div>
+
+        </article>
+
+
+        <!-- ESCAPE DIGITAL -->
+
+        <article class="game-card game-pink">
+
+            <div class="game-card-top">
+                <span class="game-category">AVENTURA</span>
+                <span class="game-number">03</span>
+            </div>
+
+            <div class="game-icon">🔐</div>
+
+            <h3>Escape digital</h3>
+
+            <p>
+                Supera diferentes desafíos y encuentra
+                la salida de esta aventura tecnológica.
+            </p>
+
+            <div class="game-card-bottom">
+                <span>🔥 Nivel avanzado</span>
+
+                <button onclick="startGame('escape')">
+                    JUGAR AHORA →
+                </button>
+            </div>
+
+        </article>
+
+
+        <!-- RETO RELÁMPAGO -->
+
+        <article class="game-card game-yellow">
+
+            <div class="game-card-top">
+                <span class="game-category">VELOCIDAD</span>
+                <span class="game-number">04</span>
+            </div>
+
+            <div class="game-icon">⚡</div>
+
+            <h3>Reto relámpago</h3>
+
+            <p>
+                Responde los desafíos y demuestra
+                tu agilidad para resolver preguntas.
+            </p>
+
+            <div class="game-card-bottom">
+                <span>⏱️ Contra el tiempo</span>
+
+                <button onclick="startGame('relampago')">
+                    JUGAR AHORA →
+                </button>
+            </div>
+
+        </article>
+
+
+        <!-- ELIGE LA HERRAMIENTA -->
+
+        <article class="game-card game-green">
+
+            <div class="game-card-top">
+                <span class="game-category">CREATIVIDAD</span>
+                <span class="game-number">05</span>
+            </div>
+
+            <div class="game-icon">💡</div>
+
+            <h3>Elige la herramienta</h3>
+
+            <p>
+                Analiza cada situación y selecciona
+                la herramienta digital más adecuada.
+            </p>
+
+            <div class="game-card-bottom">
+                <span>🧩 Nivel medio</span>
+
+                <button onclick="startGame('herramienta')">
+                    JUGAR AHORA →
+                </button>
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+            <!-- INFORMACIÓN ACADÉMICA -->
+
+            <section class="section" id="academico">
+
+                <div class="section-heading">
+                    <span>APRENDIZAJE</span>
+                    <h2>Fundamentos y metodología</h2>
+                </div>
+
+                <div class="academic-grid">
+
+                    <article>
+                        <h3>Objetivos</h3>
+                        <p>
+                           <h3>Objetivo general</h3>
+
+                          Organizar y presentar las evidencias de nuestro aprendizaje en el curso de Herramientas Digitales,                 
+                          demostrando cómo la digitalización educativa contribuye al desarrollo de competencias académicas y 
+                          profesionales en las áreas de Gastronomía, Psicología y Gestión Empresarial del Turismo.
+
+                          <h3>Objetivos específicos</h3>
+                          - Identificar herramientas digitales útiles para el aprendizaje y la elaboración de trabajos académicos.
+                          - Desarrollar habilidades para buscar, seleccionar y presentar información de manera organizada y creativa.
+                          - Reflexionar sobre los beneficios, desafíos y el uso responsable de la tecnología.
+                          - Relacionar las herramientas digitales con actividades y necesidades propias de Gastronomía, Psicología y Gestión Empresarial del Turismo.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>Fundamentación teórica</h3>
+                        <p>
+                           <h3>¿Qué sustenta nuestro portafolio digital?</h3>
+
+                           Nuestro portafolio digital se fundamenta en diferentes enfoques educativos que permiten comprender 
+                           cómo la tecnología contribuye al aprendizaje y al desarrollo de competencias académicas y profesionales 
+                           en las áreas de Gastronomía, Psicología y Gestión Empresarial del Turismo.
+
+                          <h3>1. Modelo TPACK</h3>
+                          Mishra y Koehler (2006) explican que la integración de la tecnología en la educación requiere relacionar 
+                          tres conocimientos fundamentales:
+                        - Conocimiento tecnológico:manejo de herramientas y recursos digitales.
+                        - Conocimiento pedagógico:estrategias para facilitar el aprendizaje.
+                        - Conocimiento disciplinar:conocimientos propios de cada profesión.
+
+                        Este modelo permite integrar recursos digitales con conocimientos de Gastronomía, Psicología y Gestión 
+                        Empresarial del Turismo. Por ejemplo, permite crear presentaciones de propuestas gastronómicas, elaborar 
+                        materiales sobre procesos psicológicos y desarrollar contenidos digitales relacionados con la gestión turística.
+
+                        <h3>2. Aprendizaje constructivista</h3>
+                        Este enfoque considera que los estudiantes construyen sus conocimientos mediante la participación activa, la 
+                        investigación y la resolución de problemas. Las herramientas digitales facilitan la creación de materiales y el 
+                        desarrollo de actividades prácticas.
+
+                       Estos enfoques nos permiten reconocer que la tecnología no solamente facilita la elaboración de trabajos, sino que 
+                       también fortalece nuestra autonomía, creatividad, pensamiento crítico y preparación profesional. Asimismo, nos ayuda a 
+                       comprender cómo distintas disciplinas pueden complementarse mediante el uso responsable e innovador de las herramientas digitales.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>Metodología</h3>
+                        <p>
+                           Para elaborar nuestro portafolio digital seguimos un proceso organizado y colaborativo 
+                           que nos permitió seleccionar, analizar y presentar los contenidos de manera clara.
+
+                          <h3>Fases de elaboración</h3>
+                         1. Planificación: definimos el tema central, los objetivos y la organización del portafolio.
+                         2. Investigación: recopilamos información de fuentes académicas relacionadas con la digitalización educativa.
+                         3. Selección de contenidos: identificamos los temas y materiales más importantes para nuestra formación.
+                         4. Organización: distribuimos las responsabilidades entre los integrantes del equipo.
+                         5. Diseño digital: organizamos los contenidos mediante Google Sites, incorporando textos, imágenes y recursos multimedia.
+                         6. Revisión: verificamos la redacción, presentación, referencias y funcionamiento de los enlaces.
+                         7. Publicación: compartimos el portafolio mediante un enlace de acceso público.
+                         Herramientas utilizadas: Google Sites, Gemini, Google Docs, Canva, según las actividades realizadas.                        
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>Conclusiones</h3>
+                        <p>
+                            1. La digitalización educativa representa una oportunidad para mejorar el aprendizaje universitario mediante el acceso 
+                               a información, la comunicación y la creación de contenidos.
+                            2. El portafolio digital permite organizar y presentar las evidencias de aprendizaje, mostrando nuestros avances y las 
+                               competencias desarrolladas durante el curso.
+                            3. Las herramientas digitales tienen aplicaciones importantes en Gastronomía y Gestión Empresarial del Turismo, especialmente
+                               en la elaboración de materiales gastronómicos, la gestión de proyectos y la promoción de destinos turísticos.
+                            4. El trabajo colaborativo y el uso responsable de la tecnología son fundamentales para desarrollar nuestras capacidades 
+                               académicas y profesionales.
+                            5. Como equipo, consideramos importante continuar aprendiendo y actualizando nuestros conocimientos para aprovechar las 
+                               oportunidades que ofrece la transformación digital.
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- REFERENCIAS -->
+
+            <section class="section" id="referencias">
+
+                <div class="section-heading">
+                    <span>FUENTES CONSULTADAS</span>
+                    <h2>Referencias bibliográficas</h2>
+                </div>
+
+                <div class="references">
+                    <p>
+                       1. Mishra, P., & Koehler, M. J. (2006). Technological pedagogical content knowledge: A framework for 
+                          teacher knowledge. Teachers College Record, 108(6), 1017–1054. https://doi.org/10.1111/j.1467-9620.2006.00684.x
+                       2. Vuorikari, R., Kluzer, S., & Punie, Y. (2022). DigComp 2.2: The digital competence framework for citizens: With 
+                          new examples of knowledge, skills and attitudes. Publications Office of the European Union. https://doi.org/10.2760/115376
+                       3. Anderson, J. (2010). ICT transforming education: A regional guide. UNESCO Bangkok. https://unesdoc.unesco.org/ark:/48223/pf0000189216
+                       4. Koehler, M. J., Mishra, P., Kereluik, K., Shin, T. S., & Graham, C. R. (2014). The technological pedagogical content knowledge 
+                          framework. En J. M. Spector et al. (Eds.), Handbook of Research on Educational Communications and Technology (4th ed.). 
+                          Springer.https://doi.org/10.1007/978-1-4614-3185-5_9
+                       5. UNESCO. (2023). Tecnología en la educación: ¿Una herramienta en los términos de quién? Informe de seguimiento de la 
+                          educación en el mundo.
+                       6. Organisation for Economic Co-operation and Development. (2023). OECD Digital Education Outlook 2023: Towards an Effective 
+                          Digital Education Ecosystem. OECD Publishing. https://doi.org/10.1787/c74f03de-en
+                       7. Redecker, C. (2017). European framework for the digital competence of educators: DigCompEdu. Publications Office of 
+                          the European Union. https://doi.org/10.2760/159770
+                       8. European Commission, Joint Research Centre. (s. f.). DigCompEdu: The European Framework for the Digital Competence of Educators. 
+                          https://joint-research- centre.ec.europa.eu/digcompedu_en
+                       9. Skantz-Åberg, E., Lantz-Andersson, A., Lundin, M., & Williams, P. (2022). Teachers’ professional digital competence: An overview 
+                          of conceptualisations in the literature. Cogent Education, 9(1). https://doi.org/10.1080/2331186X.2022.2063224
+                      10. Mattar, J., Ramos, D. K., & Lucas, M. R. (2022). DigComp-based digital competence assessment tools: Literature review and instrument 
+                          analysis. Education and Information Technologies, 27(8), 10843–10867. https://doi.org/10.1007/s10639-022-11034-3
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- CONTACTO -->
+
+            <section class="section contact-section" id="contacto">
+
+                <div class="section-heading">
+                    <span>CONÉCTATE CON NOSOTROS</span>
+                    <h2>Contacto</h2>
+                    <p>
+                        Gracias por visitar nuestro portafolio digital.
+                    </p>
+                </div>
+
+                <div class="contact-content">
+                    <p>EX.PLORA · Portafolio Digital RA5</p>
+                    <p>Universidad: Universidad Señor de Sipán </p>
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- PIE DE PÁGINA -->
+
+        <footer>
+            <h2>EX.PLORA</h2>
+            <p>
+                Dos disciplinas, diferentes perspectivas
+                y un mismo espacio para crear.
+            </p>
+            <small>© 2026 · Portafolio Digital</small>
+        </footer>
+
+    </div>
+
+
+    <!-- =================================
+         VENTANA DE PERFIL
+    ================================== -->
+
+    <div class="modal" id="profileModal">
+
+        <div class="modal-content">
+
+            <button class="close-modal"
+                    onclick="closeProfile()">×</button>
+
+            <h2 id="profileTitle"></h2>
+            <div id="profileBody"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =================================
+         VENTANA DE JUEGOS
+    ================================== -->
+
+    <div class="modal" id="gameModal">
+
+        <div class="modal-content game-modal-content">
+
+            <button class="close-modal"
+                    onclick="closeGame()">×</button>
+
+            <div id="gameContent"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
